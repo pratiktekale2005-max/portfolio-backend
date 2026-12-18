@@ -4,40 +4,55 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
   <title>Resume | Pratik Laxman Tekale</title>
-  <meta name="description" content="Resume of Pratik Laxman Tekale - Web Developer & BE AIDS Student">
+  <meta name="description" content="Resume of Pratik Laxman Tekale - Data Analyst at WeIntern, Full Stack Engineer at DYPCOEI Incubation Centre, Education, Research & Achievements.">
 
   <!-- Favicons -->
   <link href="assets/img/profile.jpg" rel="icon">
+  <link href="assets/img/profile.jpg" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
 
-  <!-- Main CSS -->
+  <!-- Main & AI Theme CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/ai-theme.css" rel="stylesheet">
 </head>
 
 <body class="resume-page">
+
+  <canvas id="ai-neural-canvas" aria-hidden="true"></canvas>
+  <div class="ai-ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ai-ambient-orb orb-2" aria-hidden="true"></div>
 
   <!-- Header -->
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center">
-        <h1 class="sitename">Pratik</h1>
+        <span class="brand-mark">PT</span>
+        <h1 class="sitename">Pratik Tekale</h1>
       </a>
-      <nav id="navmenu" class="navmenu">
+
+      <nav id="navmenu" class="navmenu d-flex align-items-center">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="resume.html" class="active">Resume</a></li>
           <li><a href="certifications.html">Certifications</a></li>
-
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
+        <button id="theme-toggle" class="theme-btn ms-3" type="button" aria-label="Toggle color theme">
+          <i class="bi bi-sun"></i>
+        </button>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
     </div>
   </header>
@@ -45,105 +60,177 @@
   <main class="main">
 
     <!-- Page Title -->
-    <div class="page-title">
-      <div class="container text-center">
-        <h1>Resume</h1>
-        <p>My Education, Experience & Achievements</p>
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container text-center">
+          <div class="section-eyebrow"><i class="bi bi-file-earmark-person"></i> LinkedIn-Synced Curriculum Vitae</div>
+          <h1>Resume &amp; Experience</h1>
+          <p>Work experience, engineering leadership, education, peer-reviewed publications, and hackathon milestones.</p>
+          <div class="mt-3">
+            <a href="assets/img/pratik_resume.pdf" download class="btn-ai-primary">
+              <i class="bi bi-download"></i> Download Resume PDF
+            </a>
+          </div>
+        </div>
       </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Resume</li>
+          </ol>
+        </div>
+      </nav>
     </div>
 
     <!-- Resume Section -->
     <section id="resume" class="resume section">
       <div class="container">
-        <div class="row">
+        <div class="row gy-5">
 
-          <!-- Left Column -->
-          <div class="col-lg-6">
+          <!-- Left Column: Experience & Leadership -->
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="ai-glass-card">
+              <h3 class="resume-title mt-0"><i class="bi bi-briefcase"></i> Experience</h3>
 
-            <h3 class="resume-title">Education</h3>
+              <div class="resume-item">
+                <h4>Data Analyst (Part-time / Internship)</h4>
+                <h5>Dec 2026 &ndash; Present</h5>
+                <p><em>WeIntern Pvt. Ltd. &bull; Pune District, Remote</em></p>
+                <ul>
+                  <li>Executed end-to-end E-Commerce data cleaning, deduplication, and revenue feature engineering on Online Retail datasets.</li>
+                  <li>Performed exploratory data analysis (EDA) &amp; KPI reporting (Total Revenue, Orders, AOV, Top Products, Country &amp; Monthly Trends).</li>
+                  <li>Built data visualizations using Python 3.11, Pandas, NumPy, Matplotlib, Jupyter Notebook, and Excel.</li>
+                </ul>
+              </div>
 
-            <div class="resume-item">
-              <h4>Bachelor of Engineering - Artificial Intelligence & Data Science</h4>
-              <h5>2024 - Present</h5>
-              <p><em>Dr. D. Y. Patil College of Engineering & Innovation (DYPCOEI)</em></p>
-              <p>Currently pursuing BE in AI & Data Science with strong focus on programming, machine learning, web development and data-driven technologies. Secured CGPA of 8.18 in 3rd Semester.</p>
+              <div class="resume-item">
+                <h4>Full Stack Engineer &amp; Senior Mentor</h4>
+                <h5>Jan 2026 &ndash; Present</h5>
+                <p><em>DYPCOEI Incubation Centre &bull; Pune, On-site</em></p>
+                <ul>
+                  <li>Selected Member &amp; Full Stack Engineer building production web platforms, faculty/business portfolios, and WhatsApp/call integrations.</li>
+                  <li>Serving as Senior Mentor guiding student developer teams on live client deliveries and UI/UX architecture.</li>
+                </ul>
+              </div>
+
+              <div class="resume-item">
+                <h4>Founder &amp; Technology Lead</h4>
+                <h5>2026 &ndash; Present</h5>
+                <p><em>Kalyan Infotech &bull; <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">kalyaninfotech.co.in</a></em></p>
+                <ul>
+                  <li>Delivering Web &amp; App Development, E-Commerce, AI &amp; ML integrations, UI/UX Design, Cloud &amp; Cyber Security solutions, and SEO.</li>
+                </ul>
+              </div>
+
+              <div class="resume-item">
+                <h4>Intern</h4>
+                <h5>Jan 2026 &ndash; Oct 2026</h5>
+                <p><em>Cognifyz Technologies &bull; Remote</em></p>
+                <p>Worked on practical business analytics, reporting workflows, and applied software problem-solving.</p>
+              </div>
+
+              <div class="resume-item">
+                <h4>Intern</h4>
+                <h5>Feb 2026 &ndash; Mar 2026</h5>
+                <p><em>SaiKet Systems &bull; Pune District, Remote</em></p>
+              </div>
+
+              <div class="resume-item pb-0">
+                <h4>Intern</h4>
+                <h5>Jan 2025 &ndash; Nov 2026</h5>
+                <p><em>ADVERK EDUCATION &bull; Remote</em></p>
+              </div>
+
+              <h3 class="resume-title mt-4"><i class="bi bi-people"></i> Leadership &amp; Volunteering</h3>
+
+              <div class="resume-item">
+                <h4>Shahar TSVK Pramukh</h4>
+                <h5>Oct 2025 &ndash; Oct 2026</h5>
+                <p><em>Akhil Bharatiya Vidyarthi Parishad (ABVP) &bull; Talegaon, Maharashtra</em></p>
+                <ul>
+                  <li>Led and coordinated student initiatives at city &amp; taluka level (previously College Vice President &amp; Maval Taluka TSVK Pramukh).</li>
+                  <li>Organized youth engagement, leadership development, awareness programs, and student coordination drives.</li>
+                </ul>
+              </div>
+
+              <div class="resume-item pb-0">
+                <h4>Student Volunteer</h4>
+                <h5>Mar 2025 &ndash; Feb 2026</h5>
+                <p><em>Sakal YIN (Sakali Yin)</em></p>
+                <p>Active member involved in youth, community-based organizational, and social initiatives.</p>
+              </div>
             </div>
-
-            <div class="resume-item">
-              <h4>Higher Secondary Certificate (HSC)</h4>
-              <h5>2022</h5>
-              <p><em>S.P. College, Tilak Road, Pune</em></p>
-              <p>Completed HSC with 56%. Built strong academic base and developed leadership skills during this period.</p>
-            </div>
-
-            <h3 class="resume-title">Leadership</h3>
-
-            <div class="resume-item">
-              <h4>TSVK Pramukh - Maval Taluka</h4>
-              <p><em>ABVP (Akhil Bharatiya Vidyarthi Parishad)</em></p>
-              <ul>
-                <li>Led and managed student initiatives at taluka level</li>
-                <li>Organized academic and awareness programs</li>
-                <li>Handled team coordination and decision-making</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>College Vice President - ABVP</h4>
-              <p>Actively involved in student representation, event organization, and leadership development activities.</p>
-            </div>
-
           </div>
 
-          <!-- Right Column -->
-          <div class="col-lg-6">
+          <!-- Right Column: Education, Publications & Hackathons -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="ai-glass-card">
+              <h3 class="resume-title mt-0"><i class="bi bi-mortarboard"></i> Education</h3>
 
-            <h3 class="resume-title">Experience</h3>
+              <div class="resume-item">
+                <h4>Bachelor of Engineering (B.E.) &mdash; Artificial Intelligence &amp; Data Science</h4>
+                <h5>Sep 2024 &ndash; Aug 2028</h5>
+                <p><em>Dr. D. Y. Patil College of Engineering &amp; Innovation (DYPCOEI), Varale &bull; Savitribai Phule Pune University (SPPU)</em></p>
+                <p>Focused on Artificial Intelligence, Machine Learning, Data Science, Full-Stack Engineering, and Networking. Secured <strong>CGPA 8.18</strong> in 3rd Semester.</p>
+              </div>
 
-            <div class="resume-item">
-              <h4>Business Analytics Intern (Pursuing)</h4>
-              <h5>2025 - Present</h5>
-              <p><em>Cognify Technology</em></p>
-              <ul>
-                <li>Working on business data analysis and reporting</li>
-                <li>Learning practical data-driven decision-making</li>
-                <li>Applying analytics tools in real-world scenarios</li>
-              </ul>
+              <div class="resume-item">
+                <h4>Higher Secondary Certificate (HSC) &mdash; Computer Science</h4>
+                <h5>Sep 2022 &ndash; Mar 2024</h5>
+                <p><em>Sir Parashurambhau (S.P.) College, Tilak Road, Pune</em></p>
+                <p>Grade: <strong>A</strong> &bull; Activities: ABVP Member, Sakal YIN Member.</p>
+              </div>
+
+              <div class="resume-item pb-0">
+                <h4>Secondary School Certificate (SSC)</h4>
+                <h5>Jun 2016 &ndash; May 2022</h5>
+                <p><em>Shri Girdhardas Devi Vidyalay, Karmala</em></p>
+                <p>Grade: <strong>A</strong>.</p>
+              </div>
+
+              <h3 class="resume-title mt-4"><i class="bi bi-journal-richtext"></i> Research Publications</h3>
+
+              <div class="resume-item">
+                <h4>&ldquo;Artificial Intelligence for Energy Efficiency: A Review on Smart Electricity Systems&rdquo;</h4>
+                <h5>2026 &bull; ICSAIEM-2026</h5>
+                <p><em>Multidisciplinary Journal of Research in Engineering and Technology (Vol. 13, Issue 2s)</em></p>
+                <p>Mentored by Prof. (Dr.) Dipannita Mondal (HOD, AI &amp; DS, DYPCOEI); presented at the 2nd International Conference on Sustainable AI-Driven Innovations in Engineering and Management.</p>
+              </div>
+
+              <div class="resume-item pb-0">
+                <h4>Research Paper &mdash; Electrical Engineering Domain</h4>
+                <h5>IJRAR</h5>
+                <p><em>International Journal of Research and Analytical Reviews (IJRAR)</em></p>
+                <p>Published peer-reviewed research on smart electrical engineering applications.</p>
+              </div>
+
+              <h3 class="resume-title mt-4"><i class="bi bi-trophy"></i> Hackathons &amp; Honors</h3>
+
+              <div class="resume-item">
+                <h4>PromptWars &times; BRAIN DYPCOEI (Organizer &amp; Participant)</h4>
+                <h5>Rank 16 &bull; Score 93.44</h5>
+                <p>Co-organized and competed in the AI hackathon hosted by BRAIN Student Chapter &amp; Dept. of AI, DS &amp; ML at DYPCOEI, shipping an AI prototype with Google Antigravity.</p>
+              </div>
+
+              <div class="resume-item">
+                <h4>National AI Hackathons (Google for Developers &amp; Hack2Skill)</h4>
+                <h5>2026</h5>
+                <ul>
+                  <li><strong>PromptWars &times; VYOM NMIET &amp; ABC NMIET 2026:</strong> Built AegisPulseAI &amp; campus AI prototypes.</li>
+                  <li><strong>24-Hour LLM Interfaces Hackathon:</strong> IIIT Pune &times; IIT Bombay ACM SIGCHI Student Chapter.</li>
+                </ul>
+              </div>
+
+              <div class="resume-item pb-0">
+                <h4>Ideathon &amp; Technical Competitions</h4>
+                <h5>2025 &ndash; 2026</h5>
+                <ul>
+                  <li><strong>2nd Prize Winner</strong> &mdash; College Ideathon (JeevanNet AI/Data Science Solution).</li>
+                  <li><strong>Dexterity 2K25&ndash;26 (MMCOE Pune):</strong> Prompt Wars &amp; The Grid Awakening.</li>
+                </ul>
+              </div>
             </div>
-
-            <h3 class="resume-title">Projects & Achievements</h3>
-
-            <div class="resume-item">
-              <h4>JeevanNet Mind AI Project</h4>
-              <ul>
-                <li>Won Second Prize at National Level AI Prompt War</li>
-                <li>Developed AI-based concept for innovative solution</li>
-              </ul>
-            </div>
-
-            <div class="resume-item">
-              <h4>Grid Awakening - UI/UX Design</h4>
-              <p>Designed user interface and experience focusing on usability and clean design principles.</p>
-            </div>
-
-            <div class="resume-item">
-              <h4>IBM Street Light Project</h4>
-              <p>Contributed to smart city concept project involving intelligent street lighting system.</p>
-            </div>
-
-            <div class="resume-item">
-              <h4>Business Landing Page Development</h4>
-              <p>Developed a responsive landing page for personal business using HTML, CSS and JavaScript.</p>
-            </div>
-
-            <div class="resume-item">
-              <h4>Certifications</h4>
-              <ul>
-                <li>EBISCO Certificate</li>
-                <li>National Level AI Prompt War Participation</li>
-              </ul>
-            </div>
-
           </div>
 
         </div>
@@ -155,20 +242,27 @@
   <!-- Footer -->
   <footer id="footer" class="footer text-center">
     <div class="container">
-      <p>© 2025 <strong>KALYAN SOFTWARES</strong>. All Rights Reserved</p>
+      <p class="mb-2">&copy; 2026 <strong>Pratik Laxman Tekale</strong> &bull; <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">Kalyan Infotech</a>. All Rights Reserved.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contact</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Vendor JS -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/js/main.js"></script>
-
-<a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
-   class="whatsapp-float"
-   target="_blank">
-   <i class="bi bi-whatsapp"></i>
-</a>
-
 </body>
+
 </html>

@@ -4,36 +4,44 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
   <title>About | Pratik Laxman Tekale</title>
-  <meta name="description" content="About Pratik Laxman Tekale - Web Developer and BE AIDS Student">
-  <meta name="keywords" content="Pratik Tekale, Web Developer, BE AIDS, Portfolio">
+  <meta name="description" content="About Pratik Laxman Tekale - Data Analyst at WeIntern, Full Stack Engineer & Senior Mentor at DYPCOEI Incubation Centre, and B.E. AI & Data Science Engineer.">
+  <meta name="keywords" content="Pratik Laxman Tekale, Data Analyst, Full Stack Engineer, BE AI & Data Science, DYPCOEI, WeIntern">
 
   <!-- Favicons -->
   <link href="assets/img/profile.jpg" rel="icon">
+  <link href="assets/img/profile.jpg" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
-  <!-- Main CSS -->
+  <!-- Main & AI Theme CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/ai-theme.css" rel="stylesheet">
 </head>
 
 <body class="about-page">
 
+  <canvas id="ai-neural-canvas" aria-hidden="true"></canvas>
+  <div class="ai-ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ai-ambient-orb orb-2" aria-hidden="true"></div>
+
   <!-- Header -->
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
-
       <a href="index.html" class="logo d-flex align-items-center">
-        <h1 class="sitename">Pratik</h1>
+        <span class="brand-mark">PT</span>
+        <h1 class="sitename">Pratik Tekale</h1>
       </a>
 
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu d-flex align-items-center">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html" class="active">About</a></li>
@@ -42,128 +50,194 @@
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
+        <button id="theme-toggle" class="theme-btn ms-3" type="button" aria-label="Toggle color theme">
+          <i class="bi bi-sun"></i>
+        </button>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-
     </div>
   </header>
 
   <main class="main">
 
     <!-- Page Title -->
-    <div class="page-title">
+    <div class="page-title" data-aos="fade">
       <div class="heading">
         <div class="container text-center">
+          <div class="section-eyebrow"><i class="bi bi-person-badge"></i> Profile Overview</div>
           <h1>About Me</h1>
-          <p>I am a passionate Web Developer and BE Artificial Intelligence & Data Science student.</p>
+          <p>Data Analyst at WeIntern, Full Stack Engineer &amp; Senior Mentor at DYPCOEI Incubation Centre, and B.E. Artificial Intelligence &amp; Data Science Engineer.</p>
         </div>
       </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">About</li>
+          </ol>
+        </div>
+      </nav>
     </div>
 
     <!-- About Section -->
     <section id="about" class="about section">
       <div class="container">
+        <div class="row gy-5 align-items-center">
 
-        <div class="row gy-4 justify-content-center">
-          <div class="col-lg-4">
-            <img src="assets/img/profile.jpg" class="img-fluid" alt="Pratik Profile">
+          <div class="col-lg-4" data-aos="fade-right">
+            <div class="about-photo-wrap">
+              <img src="assets/img/profile.jpg" class="img-fluid" alt="Pratik Laxman Tekale">
+            </div>
           </div>
 
-          <div class="col-lg-8 content">
-            <h2>Second Year Student & Web Developer</h2>
+          <div class="col-lg-8 content" data-aos="fade-left">
+            <div class="ai-glass-card">
+              <span class="mono-tag" style="color: var(--accent-color);">AI &amp; DATA SCIENCE &bull; FULL-STACK &bull; LEADERSHIP</span>
+              <h2 class="mt-2 mb-3">Turning Data, AI Research &amp; Code into Real-World Impact</h2>
 
-            <p class="fst-italic py-3">
-              I am a passionate and dedicated second-year BE Artificial Intelligence & Data Science (AIDS) student with a strong interest in web development and emerging technologies. I completed my HSC from SP College, Pune, where I developed a solid academic foundation and leadership qualities. I enjoy transforming ideas into real-world digital solutions and continuously strive to improve my technical and problem-solving skills.
-            </p>
+              <p style="color: var(--muted-color); line-height: 1.75;">
+                I am pursuing a <strong>Bachelor of Engineering in Artificial Intelligence &amp; Data Science</strong> at
+                Dr. D. Y. Patil College of Engineering &amp; Innovation (DYPCOEI), affiliated with Savitribai Phule Pune University (2024&ndash;2028).
+                Currently, I work as a <strong>Data Analyst at WeIntern</strong> and serve as a <strong>Full Stack Engineer &amp; Senior Mentor at DYPCOEI Incubation Centre</strong>,
+                guiding student teams to build and ship live production websites and intelligent applications.
+              </p>
 
-            <div class="row">
-              <div class="col-lg-6">
-                <ul>
-                  <li><strong>Date of Birth:</strong> 15 January 2007</li>
-                  <li><strong>Phone:</strong> 8767403677</li>
-                  <li><strong>City:</strong> Pune</li>
-                  <li><strong>Degree:</strong> BE Artificial Intelligence & Data Science</li>
-                </ul>
+              <p style="color: var(--muted-color); line-height: 1.75;">
+                I also founded <strong>Kalyan Infotech</strong> to deliver web &amp; app development, AI/ML solutions, UI/UX design, and digital growth for businesses.
+                Beyond engineering, I have published AI energy-efficiency research (ICSAIEM-2026 &amp; IJRAR) and led city-level student initiatives as
+                <strong>Shahar TSVK Pramukh (ABVP)</strong> and <strong>Student Volunteer (Sakal YIN)</strong>.
+              </p>
+
+              <div class="row mt-4">
+                <div class="col-md-6">
+                  <ul>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Location:</strong>&nbsp;Pune / Pimpri-Chinchwad, India</li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>University:</strong>&nbsp;SPPU (DYPCOEI, Varale)</li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong>&nbsp;+91 8767403677</li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong>&nbsp;15 January 2007</li>
+                  </ul>
+                </div>
+                <div class="col-md-6">
+                  <ul>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong>&nbsp;pratiklaxmantekale@gmail.com</li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Venture:</strong>&nbsp;<a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">kalyaninfotech.co.in</a></li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Availability:</strong>&nbsp;Analyst / AI / Full-Stack (Remote &amp; Pune)</li>
+                    <li><i class="bi bi-chevron-right"></i> <strong>Leadership:</strong>&nbsp;ABVP Shahar TSVK Pramukh</li>
+                  </ul>
+                </div>
               </div>
 
-              <div class="col-lg-6">
-                <ul>
-                  <li><strong>Email:</strong> pratiklaxmantekale@gmail.com</li>
-                  <li><strong>Freelance:</strong> Available</li>
-                  <li><strong>Leadership:</strong> ABVP TSVK Pramukh - Maval Taluka</li>
-                </ul>
+              <div class="d-flex flex-wrap gap-3 mt-3">
+                <a href="resume.html" class="btn-ai-primary"><i class="bi bi-file-earmark-text"></i> Full Resume Timeline</a>
+                <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener" class="btn-ai-outline">
+                  <i class="bi bi-linkedin"></i> View LinkedIn
+                </a>
               </div>
             </div>
-
-            <p class="py-3">
-              As ABVP TSVK Pramukh of Maval Taluka, I have led and coordinated student development initiatives, managed events, conducted awareness programs, and strengthened my leadership, communication, and decision-making skills. I believe in teamwork, discipline, and continuous learning.
-            </p>
-
           </div>
-        </div>
 
+        </div>
       </div>
     </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="skills section">
+    <section id="skills" class="skills section pt-2">
       <div class="container">
-
-        <div class="section-title text-center">
-          <h2>My Skills</h2>
+        <div class="section-heading text-center" data-aos="fade-up">
+          <div class="section-eyebrow"><i class="bi bi-stack"></i> Technical Stack &amp; LinkedIn Skills</div>
+          <h2>Skills &amp; Capabilities</h2>
+          <p>Core competencies across Data Analytics, Artificial Intelligence, Full-Stack Web Development, Networking, and Leadership.</p>
         </div>
 
-        <div class="row skills-content">
+        <div class="row gy-4 mb-5">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="50">
+            <div class="ai-glass-card">
+              <h4 class="mb-4"><i class="bi bi-cpu text-info me-2"></i>Data, AI &amp; Programming</h4>
 
-          <div class="col-lg-6">
+              <div class="progress">
+                <span class="skill">Python, Pandas, NumPy &amp; Matplotlib <i class="val">90%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" style="width:90%"></div>
+                </div>
+              </div>
 
-            <div class="progress">
-              <span class="skill">HTML <i class="val">100%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" style="width:100%"></div>
+              <div class="progress">
+                <span class="skill">Artificial Intelligence, ML &amp; RAG Systems <i class="val">88%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" style="width:88%"></div>
+                </div>
+              </div>
+
+              <div class="progress">
+                <span class="skill">Data Cleaning, EDA &amp; KPI Analytics <i class="val">90%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" style="width:90%"></div>
+                </div>
+              </div>
+
+              <div class="progress mb-0">
+                <span class="skill">Research &amp; Technical Writing (IJRAR / ICSAIEM) <i class="val">85%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" style="width:85%"></div>
+                </div>
               </div>
             </div>
-
-            <div class="progress">
-              <span class="skill">CSS <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" style="width:90%"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">JavaScript <i class="val">75%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" style="width:75%"></div>
-              </div>
-            </div>
-
           </div>
 
-          <div class="col-lg-6">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="120">
+            <div class="ai-glass-card">
+              <h4 class="mb-4"><i class="bi bi-window-sidebar text-info me-2"></i>Full-Stack, Cloud &amp; Networking</h4>
 
-            <div class="progress">
-              <span class="skill">Python <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" style="width:80%"></div>
+              <div class="progress">
+                <span class="skill">HTML5, CSS3, Bootstrap &amp; UI/UX Design <i class="val">95%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" style="width:95%"></div>
+                </div>
+              </div>
+
+              <div class="progress">
+                <span class="skill">JavaScript, React &amp; Next.js <i class="val">82%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" style="width:82%"></div>
+                </div>
+              </div>
+
+              <div class="progress">
+                <span class="skill">Flask, Firebase, Vercel &amp; Google Cloud <i class="val">80%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" style="width:80%"></div>
+                </div>
+              </div>
+
+              <div class="progress mb-0">
+                <span class="skill">Cisco CCNA Networking &amp; IoT Systems <i class="val">78%</i></span>
+                <div class="progress-bar-wrap">
+                  <div class="progress-bar" style="width:78%"></div>
+                </div>
               </div>
             </div>
-
-            <div class="progress">
-              <span class="skill">WordPress / CMS <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" style="width:85%"></div>
-              </div>
-            </div>
-
-            <div class="progress">
-              <span class="skill">Photoshop <i class="val">60%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" style="width:60%"></div>
-              </div>
-            </div>
-
           </div>
+        </div>
 
+        <!-- LinkedIn Endorsed & Profile Skills Matrix -->
+        <div class="ai-glass-card" data-aos="fade-up">
+          <h5 class="mb-3"><i class="bi bi-check2-circle text-info me-2"></i>Verified LinkedIn &amp; Technical Skill Tags</h5>
+          <div class="tech-pill-group">
+            <span class="tech-pill">Artificial Intelligence (AI)</span>
+            <span class="tech-pill">Data AI &amp; Analytics</span>
+            <span class="tech-pill">Analytical Skills</span>
+            <span class="tech-pill">Research Skills</span>
+            <span class="tech-pill">Generative AI &amp; RAG</span>
+            <span class="tech-pill">Python 3.11 / Jupyter</span>
+            <span class="tech-pill">Next.js / React</span>
+            <span class="tech-pill">Flask Backend</span>
+            <span class="tech-pill">Cisco CCNA Networking</span>
+            <span class="tech-pill">Electrical Engineering &amp; Smart Street Lighting</span>
+            <span class="tech-pill">EBSCO Research</span>
+            <span class="tech-pill">Leadership &amp; Mentoring</span>
+            <span class="tech-pill">Teamwork &amp; Communication</span>
+            <span class="tech-pill">Business Networking</span>
+          </div>
         </div>
 
       </div>
@@ -174,20 +248,27 @@
   <!-- Footer -->
   <footer id="footer" class="footer text-center">
     <div class="container">
-      <p>© 2025 <strong>KALYAN SOFTWARES</strong>. All Rights Reserved</p>
+      <p class="mb-2">&copy; 2026 <strong>Pratik Laxman Tekale</strong> &bull; <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">Kalyan Infotech</a>. All Rights Reserved.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contact</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Vendor JS -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/js/main.js"></script>
-
-<a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
-   class="whatsapp-float"
-   target="_blank">
-   <i class="bi bi-whatsapp"></i>
-</a>
-
 </body>
+
 </html>

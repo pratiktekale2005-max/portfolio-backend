@@ -4,79 +4,57 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Portfolio Details - Personal Bootstrap Template</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <title>Project Details | Pratik Laxman Tekale</title>
+  <meta name="description" content="Detailed case study of AI, Data Analytics, and Full-Stack projects by Pratik Laxman Tekale.">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/profile.jpg" rel="icon">
+  <link href="assets/img/profile.jpg" rel="apple-touch-icon">
 
-  <!-- Fonts -->
+  <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
-  <!-- Main CSS File -->
+  <!-- Main & AI Theme CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Personal
-  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
-  * Updated: Mar 05 2025 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <link href="assets/css/ai-theme.css" rel="stylesheet">
 </head>
 
 <body class="portfolio-details-page">
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+  <canvas id="ai-neural-canvas" aria-hidden="true"></canvas>
+  <div class="ai-ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ai-ambient-orb orb-2" aria-hidden="true"></div>
 
+  <!-- Header -->
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.webp" alt=""> -->
-        <h1 class="sitename">Personal</h1>
+        <span class="brand-mark">PT</span>
+        <h1 class="sitename">Pratik Tekale</h1>
       </a>
 
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu d-flex align-items-center">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="resume.html">Resume</a></li>
-         <li><a href="certifications.html">Certifications</a></li>
-
-          <li><a href="portfolio.html">Portfolio</a></li>
-          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
-            </ul>
-          </li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
+        <button id="theme-toggle" class="theme-btn ms-3" type="button" aria-label="Toggle color theme">
+          <i class="bi bi-sun"></i>
+        </button>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-
     </div>
   </header>
 
@@ -85,152 +63,235 @@
     <!-- Page Title -->
     <div class="page-title" data-aos="fade">
       <div class="heading">
-        <div class="container">
-          <div class="row d-flex justify-content-center text-center">
-            <div class="col-lg-8">
-              <h1>Portfolio Details</h1>
-              <p class="mb-0">Odio et unde deleniti. Deserunt numquam exercitationem. Officiis quo odio sint voluptas consequatur ut a odio voluptatem. Sit dolorum debitis veritatis natus dolores. Quasi ratione sint. Sit quaerat ipsum dolorem.</p>
-            </div>
-          </div>
+        <div class="container text-center">
+          <div class="section-eyebrow" id="proj-eyebrow"><i class="bi bi-cpu"></i> Case Study</div>
+          <h1 id="proj-title">Project Details</h1>
+          <p id="proj-subtitle">Architecture, technology stack, and outcomes.</p>
         </div>
       </div>
       <nav class="breadcrumbs">
         <div class="container">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li class="current">Portfolio Details</li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li class="current" id="proj-breadcrumb">Details</li>
           </ol>
         </div>
       </nav>
-    </div><!-- End Page Title -->
+    </div>
 
     <!-- Portfolio Details Section -->
     <section id="portfolio-details" class="portfolio-details section">
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
+      <div class="container" data-aos="fade-up">
         <div class="row gy-4">
 
-          <div class="col-lg-8">
-            <div class="portfolio-details-slider swiper init-swiper">
-
-              <script type="application/json" class="swiper-config">
-                {
-                  "loop": true,
-                  "speed": 600,
-                  "autoplay": {
-                    "delay": 5000
-                  },
-                  "slidesPerView": "auto",
-                  "pagination": {
-                    "el": ".swiper-pagination",
-                    "type": "bullets",
-                    "clickable": true
-                  }
-                }
-              </script>
-
-              <div class="swiper-wrapper align-items-center">
-
-                <div class="swiper-slide">
-                  <img src="assets/img/portfolio/portfolio-1.webp" alt="">
-                </div>
-
-                <div class="swiper-slide">
-                  <img src="assets/img/portfolio/portfolio-10.webp" alt="">
-                </div>
-
-                <div class="swiper-slide">
-                  <img src="assets/img/portfolio/portfolio-7.webp" alt="">
-                </div>
-
-                <div class="swiper-slide">
-                  <img src="assets/img/portfolio/portfolio-4.webp" alt="">
-                </div>
-
-              </div>
-              <div class="swiper-pagination"></div>
+          <div class="col-lg-7">
+            <div class="ai-glass-card p-3" id="proj-media-wrap">
+              <!-- Populated dynamically -->
             </div>
           </div>
 
-          <div class="col-lg-4">
-            <div class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-              <h3>Project information</h3>
-              <ul>
-                <li><strong>Category</strong>: Web design</li>
-                <li><strong>Client</strong>: ASU Company</li>
-                <li><strong>Project date</strong>: 01 March, 2020</li>
-                <li><strong>Project URL</strong>: <a href="#">www.example.com</a></li>
-              </ul>
-            </div>
-            <div class="portfolio-description" data-aos="fade-up" data-aos-delay="300">
-              <h2>Exercitationem repudiandae officiis neque suscipit</h2>
-              <p>
-                Autem ipsum nam porro corporis rerum. Quis eos dolorem eos itaque inventore commodi labore quia quia. Exercitationem repudiandae officiis neque suscipit non officia eaque itaque enim. Voluptatem officia accusantium nesciunt est omnis tempora consectetur dignissimos. Sequi nulla at esse enim cum deserunt eius.
-              </p>
+          <div class="col-lg-5">
+            <div class="ai-glass-card">
+              <h3 class="mb-3">Project Information</h3>
+              <ul class="list-unstyled mb-4" id="proj-meta-list"></ul>
+
+              <h4 class="mb-2" id="proj-desc-heading">Overview</h4>
+              <p id="proj-description" style="color: var(--muted-color); line-height: 1.75;"></p>
+
+              <div class="tech-pill-group mb-4" id="proj-tags"></div>
+
+              <div class="d-flex flex-wrap gap-2">
+                <a href="portfolio.html" class="btn-ai-outline"><i class="bi bi-arrow-left"></i> All Projects</a>
+                <a href="#" id="proj-live-btn" target="_blank" rel="noopener" class="btn-ai-primary d-none">
+                  <i class="bi bi-box-arrow-up-right"></i> Open Live Link
+                </a>
+              </div>
             </div>
           </div>
 
         </div>
-
       </div>
-
-    </section><!-- /Portfolio Details Section -->
+    </section>
 
   </main>
 
-  <footer id="footer" class="footer dark-background">
+  <!-- Footer -->
+  <footer id="footer" class="footer text-center">
     <div class="container">
-      <h3 class="sitename">Personal</h3>
-      <p>Et aut eum quis fuga eos sunt ipsa nihil. Labore corporis magni eligendi fuga maxime saepe commodi placeat.</p>
-      <div class="social-links d-flex justify-content-center">
-        <a href=""><i class="bi bi-twitter-x"></i></a>
-        <a href=""><i class="bi bi-facebook"></i></a>
-        <a href=""><i class="bi bi-instagram"></i></a>
-        <a href=""><i class="bi bi-skype"></i></a>
-        <a href=""><i class="bi bi-linkedin"></i></a>
-      </div>
-      <div class="container">
-        <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename">Personal</strong> <span>All Rights Reserved</span>
-        </div>
-        <div class="credits">
-          <!-- All the links in the footer should remain intact. -->
-          <!-- You can delete the links only if you've purchased the pro version. -->
-          <!-- Licensing information: https://bootstrapmade.com/license/ -->
-          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
-        </div>
+      <p class="mb-2">&copy; 2026 <strong>Pratik Laxman Tekale</strong> &bull; <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">Kalyan Infotech</a>. All Rights Reserved.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contact</a>
       </div>
     </div>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
+  <a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
 
-  <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-
-  <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
 
-<a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
-   class="whatsapp-float"
-   target="_blank">
-   <i class="bi bi-whatsapp"></i>
-</a>
+  <script>
+    (function () {
+      const PROJECTS = {
+        aegispulse: {
+          eyebrow: "AGENTIC AI • HACK2SKILL",
+          title: "AegisPulseAI",
+          subtitle: "Secure, intelligent and autonomous Agentic AI application.",
+          category: "Agentic AI / Cloud Application",
+          context: "PromptWars × NMIET (Hack2Skill)",
+          date: "November 2026",
+          url: "https://lnkd.in/ddaMkfXD",
+          description: "Submitted for the 'Build Beyond AI: Engineer Secure, Intelligent and Autonomous Applications' challenge. Engineered end-to-end with Google Cloud, Gemini models, Firebase backend services, and deployed on Vercel.",
+          tags: ["Gemini AI", "Google Cloud", "Firebase", "Vercel", "Agentic Workflows"],
+          icon: "bi-shield-shaded"
+        },
+        citypulse: {
+          eyebrow: "URBAN AI • NEXT.JS",
+          title: "CityPulse AI",
+          subtitle: "Real-time spatial urban intelligence & hazard-avoidance routing.",
+          category: "AI & Spatial Web Dashboard",
+          context: "PROMPTWAR Hackathon (Rank 16 • Score 93.44)",
+          date: "October 2026",
+          url: "https://lnkd.in/d79wCNkA",
+          description: "Built an interactive Mumbai urban intelligence platform unifying multimodal citizen feeds, live weather & traffic APIs, explore-and-compare analytics, and hazard-avoidance routing using Next.js, React, and AI/ML.",
+          tags: ["Next.js", "React", "AI/ML", "Spatial Maps", "Live APIs"],
+          icon: "bi-geo-alt-fill"
+        },
+        weintern: {
+          eyebrow: "DATA ANALYTICS • WEINTERN",
+          title: "E-Commerce Sales & KPI Analytics",
+          subtitle: "Data cleaning, EDA & executive visualizations on Online Retail data.",
+          category: "Data Science & Analytics",
+          context: "WeIntern Pvt. Ltd. (Data Analyst Internship)",
+          date: "December 2026",
+          url: "",
+          description: "Cleaned raw online retail transaction data by handling missing records, deduplicating entries, formatting timestamps, and engineering Revenue features. Derived core KPIs including total revenue, order count, AOV, units sold, top products, and country-wise/monthly sales charts.",
+          tags: ["Python 3.11", "Pandas", "NumPy", "Matplotlib", "Jupyter Notebook", "Excel"],
+          icon: "bi-graph-up-arrow"
+        },
+        energy: {
+          eyebrow: "ML + FLASK • RESEARCH",
+          title: "AI-Powered Energy Efficiency System",
+          subtitle: "Predictive smart electricity dashboard backed by ICSAIEM-2026 research.",
+          category: "Machine Learning Web App",
+          context: "DYPCOEI Research & ICSAIEM-2026",
+          date: "2026",
+          url: "",
+          description: "Full-stack ML web dashboard built with Python and Flask that predicts and optimizes energy consumption patterns, paired with the published review paper 'Artificial Intelligence for Energy Efficiency: A Review on Smart Electricity Systems'.",
+          tags: ["Python", "Flask", "Machine Learning", "Smart Energy", "ICSAIEM-2026"],
+          icon: "bi-lightning-charge"
+        },
+        dhaga: {
+          eyebrow: "LIVE PRODUCTION • CLIENT",
+          title: "Dhaga of India",
+          subtitle: "Commercial product showcase website with WhatsApp commerce flow.",
+          category: "Full-Stack / Responsive Web",
+          context: "DYPCOEI Team Delivery",
+          date: "2026",
+          url: "https://dhagaofindia.com",
+          description: "Designed and shipped a live production showcase website featuring responsive UI layouts, brand presentation, and direct WhatsApp ordering integration.",
+          tags: ["HTML5", "CSS3", "JavaScript", "WhatsApp Integration"],
+          icon: "bi-bag-check"
+        },
+        kalyan: {
+          eyebrow: "TECH VENTURE • FOUNDER",
+          title: "Kalyan Infotech",
+          subtitle: "Full-service software, AI, and digital growth studio.",
+          category: "Software & Digital Agency",
+          context: "Founder & Lead Engineer",
+          date: "2026 – Present",
+          url: "https://www.kalyaninfotech.co.in/",
+          description: "Founded Kalyan Infotech ('BUILD. INNOVATE. GROW.') offering Web & App Development, E-Commerce & Software Development, AI & Machine Learning, UI/UX Design, Cloud & Cyber Security Solutions, and SEO.",
+          tags: ["Web & App Dev", "AI & ML", "UI/UX", "Cloud & Security", "SEO"],
+          icon: "bi-buildings"
+        },
+        jeevannet: {
+          eyebrow: "IDEATHON 2ND PRIZE",
+          title: "JeevanNet",
+          subtitle: "Hospital Management System & Mind AI concept.",
+          category: "Healthcare Web & AI Concept",
+          context: "College Ideathon (2nd Prize Winner)",
+          date: "2025 – 2026",
+          url: "",
+          description: "Designed a patient-centric Hospital Management System and Mind AI solution that secured 2nd Prize in the College Level Ideathon.",
+          tags: ["Healthcare Tech", "AI Concept", "Web UI", "System Design"],
+          images: ["assets/img/portfolio/jeevannet.jpg"]
+        },
+        oswap: {
+          eyebrow: "WEB APPLICATION",
+          title: "OSWAP",
+          subtitle: "Online Service Web Application.",
+          category: "Web Design & Development",
+          context: "Portfolio Project",
+          date: "2025",
+          url: "",
+          description: "Built an Online Service Web Application focused on accessible service discovery, structured workflows, and clean responsive design.",
+          tags: ["HTML5", "CSS3", "Bootstrap", "JavaScript"],
+          images: ["assets/img/portfolio/oswap1.jpg", "assets/img/portfolio/oswap2.jpg"]
+        }
+      };
 
+      const params = new URLSearchParams(window.location.search);
+      const key = params.get("project") || "aegispulse";
+      const data = PROJECTS[key] || PROJECTS.aegispulse;
+
+      document.title = data.title + " | Pratik Laxman Tekale";
+      document.getElementById("proj-eyebrow").innerHTML = '<i class="bi bi-cpu"></i> ' + data.eyebrow;
+      document.getElementById("proj-title").textContent = data.title;
+      document.getElementById("proj-subtitle").textContent = data.subtitle;
+      document.getElementById("proj-breadcrumb").textContent = data.title;
+      document.getElementById("proj-description").textContent = data.description;
+
+      const metaList = document.getElementById("proj-meta-list");
+      metaList.innerHTML = `
+        <li class="mb-2"><strong>Category:</strong> <span style="color: var(--muted-color);">${data.category}</span></li>
+        <li class="mb-2"><strong>Context:</strong> <span style="color: var(--muted-color);">${data.context}</span></li>
+        <li class="mb-2"><strong>Date:</strong> <span style="color: var(--muted-color);">${data.date}</span></li>
+      `;
+
+      const tagsEl = document.getElementById("proj-tags");
+      tagsEl.innerHTML = data.tags.map(t => `<span class="tech-pill">${t}</span>`).join("");
+
+      const liveBtn = document.getElementById("proj-live-btn");
+      if (data.url) {
+        liveBtn.href = data.url;
+        liveBtn.classList.remove("d-none");
+      }
+
+      const mediaWrap = document.getElementById("proj-media-wrap");
+      if (data.images && data.images.length) {
+        mediaWrap.innerHTML = data.images.map(src =>
+          `<img src="${src}" alt="${data.title}" class="img-fluid rounded-4 w-100 mb-2">`
+        ).join("");
+      } else {
+        mediaWrap.innerHTML = `
+          <div class="project-banner-art rounded-4" style="min-height: 340px;">
+            <div class="d-flex justify-content-between align-items-start">
+              <div class="banner-icon" style="width:64px;height:64px;font-size:1.9rem;"><i class="bi ${data.icon || "bi-cpu"}"></i></div>
+              <span class="tech-pill">${data.context}</span>
+            </div>
+            <div>
+              <span class="mono-tag" style="color: var(--accent-color);">${data.eyebrow}</span>
+              <h2 class="mt-2 mb-1">${data.title}</h2>
+              <p class="mb-0" style="color: var(--muted-color);">${data.subtitle}</p>
+            </div>
+          </div>
+        `;
+      }
+    })();
+  </script>
 </body>
+
 </html>

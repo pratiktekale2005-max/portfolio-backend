@@ -4,18 +4,18 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-  <title>Pratik Laxman Tekale | Portfolio</title>
-  <meta name="description" content="Portfolio of Pratik Laxman Tekale - Web Developer">
-  <meta name="keywords" content="Pratik Tekale, Web Developer, Portfolio">
+  <title>Pratik Laxman Tekale | AI, Data Analytics & Full Stack Engineer</title>
+  <meta name="description" content="Portfolio of Pratik Laxman Tekale - Data Analyst at WeIntern, Full Stack Engineer & Senior Mentor at DYPCOEI Incubation Centre, BE AI & Data Science Engineer, and Founder of Kalyan Infotech.">
+  <meta name="keywords" content="Pratik Laxman Tekale, Data Analyst, WeIntern, Full Stack Engineer, DYPCOEI, AI & Data Science, Kalyan Infotech, Portfolio">
 
   <!-- Favicons -->
   <link href="assets/img/profile.jpg" rel="icon">
+  <link href="assets/img/profile.jpg" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Poppins&family=Raleway&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -24,106 +24,331 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
-  <!-- Main CSS -->
+  <!-- Main & AI Theme CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
-
+  <link href="assets/css/ai-theme.css" rel="stylesheet">
 </head>
 
 <body class="index-page">
-  <!-- Loader -->
-<div id="loader">
-  <div class="loader-content">
-    <div class="spinner"></div>
+
+  <!-- AI Neural Network Background & Aurora Orbs -->
+  <canvas id="ai-neural-canvas" aria-hidden="true"></canvas>
+  <div class="ai-ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ai-ambient-orb orb-2" aria-hidden="true"></div>
+
+  <!-- AI Loader -->
+  <div id="loader">
+    <div class="ai-loader-ring"></div>
+    <div class="ai-loader-text">Initializing Neural Portfolio...</div>
   </div>
-</div>
 
   <!-- Header -->
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center">
-        <h1 class="sitename">Pratik</h1>
+        <span class="brand-mark">PT</span>
+        <h1 class="sitename">Pratik Tekale</h1>
       </a>
 
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu d-flex align-items-center">
         <ul>
           <li><a href="index.html" class="active">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="resume.html">Resume</a></li>
           <li><a href="certifications.html">Certifications</a></li>
-
           <li><a href="portfolio.html">Portfolio</a></li>
           <li><a href="contact.html">Contact</a></li>
-          <li>
-  <button id="theme-toggle" class="theme-btn">
-    <i class="bi bi-moon"></i>
-  </button>
-</li>
-
         </ul>
+        <button id="theme-toggle" class="theme-btn ms-3" type="button" aria-label="Toggle color theme">
+          <i class="bi bi-sun"></i>
+        </button>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section id="hero" class="hero section">
-  <div id="particles-js"></div>
+  <main class="main">
 
-  <div class="container">
-    <div class="row align-items-center" style="min-height: 100vh;">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+      <div class="container">
+        <div class="row align-items-center gy-5">
 
-      <!-- LEFT TEXT -->
-      <div class="col-lg-7">
-        <h2>Pratik Laxman Tekale</h2>
+          <!-- Left Column: Intro & CTAs -->
+          <div class="col-lg-7" data-aos="fade-up">
+            <div class="ai-status-pill">
+              <span class="pulse-dot"></span>
+              <span>Data Analyst @ WeIntern &bull; Full Stack @ DYPCOEI</span>
+            </div>
 
-        <p>
-          I'm 
-          <span class="typed"
-            data-typed-items="Web Developer, AI & Data Science Student, UI/UX Designer, Future Tech Innovator">
-          </span>
-        </p>
+            <h2 class="hero-title">
+              Hi, I'm <span class="text-gradient">Pratik Laxman Tekale</span>
+            </h2>
 
-        <p class="mt-3 fs-5">
-          Turning imagination into reality
-        </p>
+            <p class="hero-typed-line">
+              Building as <span class="typed" data-typed-items="Data Analyst at WeIntern, Full Stack Engineer at DYPCOEI, AI &amp; Data Science Researcher, Founder of Kalyan Infotech"></span>
+            </p>
 
-        <div class="social-links mt-4">
-          <a href="https://www.linkedin.com/in/pratik-tekale-26753733b" target="_blank">
-            <i class="bi bi-linkedin"></i>
-          </a>
+            <p class="hero-summary">
+              B.E. Artificial Intelligence &amp; Data Science undergraduate (SPPU / DYPCOEI, Pune) bridging
+              <strong>Data Analytics</strong>, <strong>Agentic AI &amp; RAG</strong>, and <strong>Full-Stack Engineering</strong>.
+              Published AI researcher (ICSAIEM-2026 &amp; IJRAR), Senior Mentor at DYPCOEI Incubation Centre, and founder at Kalyan Infotech.
+            </p>
 
-          <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank">
-            <i class="bi bi-github"></i>
-          </a>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="portfolio.html" class="btn-ai-primary">
+                <i class="bi bi-cpu"></i> Explore AI &amp; Dev Projects
+              </a>
+              <a href="assets/img/pratik_resume.pdf" download class="btn-ai-outline">
+                <i class="bi bi-download"></i> Download Resume
+              </a>
+              <a href="contact.html" class="btn-ai-outline">
+                <i class="bi bi-chat-dots"></i> Let's Connect
+              </a>
+            </div>
 
-          <a href="assets/img/pratik_resume.pdf" download class="resume-btn ms-3">
-            <i class="bi bi-download"></i>
-          </a>
+            <div class="ai-social-row">
+              <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener" class="ai-social-pill" title="LinkedIn Profile" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank" rel="noopener" class="ai-social-pill" title="GitHub" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+              <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener" class="ai-social-pill" title="Kalyan Infotech" aria-label="Kalyan Infotech">
+                <i class="bi bi-globe2"></i>
+              </a>
+              <a href="mailto:pratiklaxmantekale@gmail.com" class="ai-social-pill" title="Email Pratik" aria-label="Email">
+                <i class="bi bi-envelope"></i>
+              </a>
+              <span class="mono-tag ms-2 text-muted d-none d-sm-inline" style="color: var(--muted-color) !important;">
+                <i class="bi bi-geo-alt text-info me-1"></i>Pune, Maharashtra, India
+              </span>
+            </div>
+          </div>
+
+          <!-- Right Column: AI Holographic Profile Frame -->
+          <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="120">
+            <div class="ai-hero-visual">
+              <div class="ai-holo-card">
+                <div class="ai-holo-glow"></div>
+                <div class="ai-holo-ring"></div>
+                <div class="ai-holo-inner">
+                  <img src="assets/img/profile.jpg" alt="Pratik Laxman Tekale">
+                </div>
+
+                <div class="ai-hud-chip chip-top">
+                  <i class="bi bi-stars"></i>
+                  <span>BE AI &amp; Data Science</span>
+                </div>
+
+                <div class="ai-hud-chip chip-bottom">
+                  <i class="bi bi-diagram-3"></i>
+                  <span>Senior Mentor &bull; DYPCOEI</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
-    </div>
-  </div>
+    </section>
 
-<div class="custom-hero-image">
-  <img src="assets/img/profile.jpg" alt="Pratik Profile">
-</div>
+    <!-- LinkedIn Impact Metrics Section -->
+    <section class="section pt-0 pb-5">
+      <div class="container">
+        <div class="ai-metrics-grid" data-aos="fade-up">
+          <div class="ai-metric-card">
+            <div class="ai-metric-num"><span class="purecounter" data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1">6</span>+</div>
+            <div class="ai-metric-label">Industry &amp; Leadership Roles</div>
+          </div>
+          <div class="ai-metric-card">
+            <div class="ai-metric-num"><span class="purecounter" data-purecounter-start="0" data-purecounter-end="8" data-purecounter-duration="1">8</span>+</div>
+            <div class="ai-metric-label">AI, Analytics &amp; Live Web Projects</div>
+          </div>
+          <div class="ai-metric-card">
+            <div class="ai-metric-num"><span class="purecounter" data-purecounter-start="0" data-purecounter-end="2" data-purecounter-duration="1">2</span></div>
+            <div class="ai-metric-label">Published Research Papers</div>
+          </div>
+          <div class="ai-metric-card">
+            <div class="ai-metric-num"><span class="purecounter" data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1">12</span>+</div>
+            <div class="ai-metric-label">Certifications &amp; Hackathons</div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-</section>
+    <!-- Core Domains Section -->
+    <section class="section pt-4">
+      <div class="container">
+        <div class="section-heading text-center" data-aos="fade-up">
+          <div class="section-eyebrow"><i class="bi bi-cpu-fill"></i> Core Capabilities</div>
+          <h2>Where Data, AI &amp; Engineering Meet</h2>
+          <p>Focused on turning raw datasets, LLM workflows, and modern web stacks into measurable real-world products.</p>
+        </div>
 
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
+            <div class="ai-glass-card">
+              <div class="ai-icon-box"><i class="bi bi-bar-chart-line"></i></div>
+              <h4>Data Analytics &amp; Visualization</h4>
+              <p style="color: var(--muted-color);">
+                Data cleaning, exploratory data analysis (EDA), KPI modeling, and executive visual dashboards using Python, Pandas, NumPy, Matplotlib, and Excel — applied at WeIntern.
+              </p>
+              <div class="tech-pill-group mt-3">
+                <span class="tech-pill">Python 3.11</span>
+                <span class="tech-pill">Pandas</span>
+                <span class="tech-pill">Matplotlib</span>
+                <span class="tech-pill">Excel</span>
+              </div>
+            </div>
+          </div>
 
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="120">
+            <div class="ai-glass-card">
+              <div class="ai-icon-box"><i class="bi bi-robot"></i></div>
+              <h4>Generative &amp; Agentic AI</h4>
+              <p style="color: var(--muted-color);">
+                Designing RAG architectures, multimodal urban intelligence apps, and autonomous AI workflows (Gemini, Google Cloud, Antigravity) across national hackathons.
+              </p>
+              <div class="tech-pill-group mt-3">
+                <span class="tech-pill">RAG</span>
+                <span class="tech-pill">Gemini AI</span>
+                <span class="tech-pill">Machine Learning</span>
+                <span class="tech-pill">Prompt Eng.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-12" data-aos="fade-up" data-aos-delay="190">
+            <div class="ai-glass-card">
+              <div class="ai-icon-box"><i class="bi bi-code-slash"></i></div>
+              <h4>Full-Stack Web &amp; Mentoring</h4>
+              <p style="color: var(--muted-color);">
+                Building live production platforms, Flask ML backends, and Next.js/React interfaces as Full Stack Engineer &amp; Senior Mentor at DYPCOEI Incubation Centre and Kalyan Infotech.
+              </p>
+              <div class="tech-pill-group mt-3">
+                <span class="tech-pill">Next.js / React</span>
+                <span class="tech-pill">Flask</span>
+                <span class="tech-pill">Firebase</span>
+                <span class="tech-pill">UI/UX</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Highlights Section -->
+    <section class="section pt-2">
+      <div class="container">
+        <div class="section-heading text-center" data-aos="fade-up">
+          <div class="section-eyebrow"><i class="bi bi-lightning-charge-fill"></i> Recent Milestones</div>
+          <h2>Featured LinkedIn Highlights</h2>
+          <p>Recent engineering builds, hackathon prototypes, analytics work, and peer-reviewed AI research.</p>
+        </div>
+
+        <div class="row gy-4">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="60">
+            <div class="ai-glass-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="mono-tag" style="color: var(--accent-color);">AGENTIC AI &bull; HACK2SKILL</span>
+                  <span class="tech-pill">PromptWars &times; NMIET</span>
+                </div>
+                <h4>AegisPulseAI &mdash; Autonomous AI Application</h4>
+                <p style="color: var(--muted-color);">
+                  Engineered a secure, intelligent agentic AI platform for "Build Beyond AI" using Google Cloud, Gemini, Firebase, and Vercel.
+                </p>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="portfolio.html" class="fw-semibold">View in Portfolio <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="120">
+            <div class="ai-glass-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="mono-tag" style="color: var(--accent-color);">URBAN AI &bull; NEXT.JS</span>
+                  <span class="tech-pill">Rank 16 &bull; Score 93.44</span>
+                </div>
+                <h4>CityPulse AI &mdash; Spatial Urban Intelligence</h4>
+                <p style="color: var(--muted-color);">
+                  Unifies multimodal citizen feeds, live weather &amp; traffic APIs, and hazard-avoidance routing on interactive spatial maps.
+                </p>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="portfolio.html" class="fw-semibold">Explore Architecture <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="180">
+            <div class="ai-glass-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="mono-tag" style="color: var(--accent-color);">DATA ANALYTICS &bull; WEINTERN</span>
+                  <span class="tech-pill">Python &amp; Pandas</span>
+                </div>
+                <h4>E-Commerce Sales &amp; KPI Analytics</h4>
+                <p style="color: var(--muted-color);">
+                  End-to-end data cleaning, deduplication, revenue KPI extraction (AOV, top SKUs, monthly &amp; regional trends), and visual reporting.
+                </p>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="resume.html" class="fw-semibold">See Experience <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="240">
+            <div class="ai-glass-card d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="mono-tag" style="color: var(--accent-color);">PUBLICATION &bull; ICSAIEM-2026</span>
+                  <span class="tech-pill">Vol. 13, Issue 2s</span>
+                </div>
+                <h4>AI for Energy Efficiency: Smart Electricity Systems</h4>
+                <p style="color: var(--muted-color);">
+                  Published in the Multidisciplinary Journal of Research in Engineering &amp; Technology and presented at ICSAIEM-2026 alongside a full-stack Flask ML energy dashboard.
+                </p>
+              </div>
+              <div class="d-flex justify-content-between align-items-center mt-3">
+                <a href="resume.html" class="fw-semibold">Read Research Details <i class="bi bi-arrow-right"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
 
   <!-- Footer -->
-  <footer id="footer" class="footer dark-background">
-    <div class="container text-center">
-      <p>© 2025 <strong>KALYAN SOFTWARES</strong>. All Rights Reserved</p>
+  <footer id="footer" class="footer text-center">
+    <div class="container">
+      <p class="mb-2">
+        &copy; 2026 <strong>Pratik Laxman Tekale</strong> &bull; <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">Kalyan Infotech</a>. All Rights Reserved.
+      </p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contact</a>
+      </div>
     </div>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+  <!-- Scroll Top & WhatsApp -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
     <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
   </a>
 
   <!-- Vendor JS Files -->
@@ -135,13 +360,7 @@
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
 
   <!-- Main JS -->
-   <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
   <script src="assets/js/main.js"></script>
-<a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
-   class="whatsapp-float"
-   target="_blank">
-   <i class="bi bi-whatsapp"></i>
-</a>
 
 </body>
 </html>

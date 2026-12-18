@@ -5,70 +5,56 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Certifications | Pratik Laxman Tekale</title>
-  <meta name="description" content="Professional Certifications of Pratik Laxman Tekale">
-  <meta name="keywords" content="Pratik Tekale, Certifications, Portfolio, UI UX, Developer">
+  <meta name="description" content="Certifications & Credentials of Pratik Laxman Tekale - Cisco CCNA, IBM RAG, Udemy ML A-Z, Anthropic AI Fluency, Infosys Springboard, EBSCO, and Hackathons.">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/profile.jpg" rel="icon">
+  <link href="assets/img/profile.jpg" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto&family=Poppins&family=Raleway&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Vendor CSS -->
+  <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
-  <!-- Main CSS -->
+  <!-- Main & AI Theme CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/ai-theme.css" rel="stylesheet">
 </head>
-
 
 <body class="certificates">
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+  <canvas id="ai-neural-canvas" aria-hidden="true"></canvas>
+  <div class="ai-ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ai-ambient-orb orb-2" aria-hidden="true"></div>
 
+  <!-- Header -->
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.webp" alt=""> -->
-        <h1 class="sitename">Personal</h1>
+        <span class="brand-mark">PT</span>
+        <h1 class="sitename">Pratik Tekale</h1>
       </a>
 
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu d-flex align-items-center">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="resume.html">Resume</a></li>
-          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="certifications.html" class="active">Certifications</a></li>
           <li><a href="portfolio.html">Portfolio</a></li>
-          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
-            </ul>
-          </li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
+        <button id="theme-toggle" class="theme-btn ms-3" type="button" aria-label="Toggle color theme">
+          <i class="bi bi-sun"></i>
+        </button>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-
     </div>
   </header>
 
@@ -77,14 +63,10 @@
     <!-- Page Title -->
     <div class="page-title" data-aos="fade">
       <div class="heading">
-        <div class="container">
-          <div class="row d-flex justify-content-center text-center">
-            <div class="col-lg-8">
-              <h1>Certifications</h1>
-
-              
-            </div>
-          </div>
+        <div class="container text-center">
+          <div class="section-eyebrow"><i class="bi bi-patch-check-fill"></i> Verified Credentials</div>
+          <h1>Certifications &amp; Training</h1>
+          <p>Industry certifications, AI &amp; networking credentials, technical workshops, and national hackathon achievements.</p>
         </div>
       </div>
       <nav class="breadcrumbs">
@@ -92,150 +74,291 @@
           <ol>
             <li><a href="index.html">Home</a></li>
             <li class="current">Certifications</li>
-
           </ol>
         </div>
       </nav>
-    </div><!-- End Page Title -->
-
-    
-<!-- Certifications Section -->
-<section id="certifications" class="section">
-
-  <div class="container section-title text-center">
-    
-    <p>My Professional Certifications</p>
-  </div>
-
-  <div class="container">
-    <div class="row gy-4">
-
-      <!-- EBSCO -->
-      <div class="col-lg-4 col-md-6 text-center">
-        <h5>
-          <a href="assets/img/certificates/cert_ebsco.jpg" class="glightbox" data-gallery="certificates">
-            EBSCO Certification
-          </a>
-        </h5>
-      </div>
-
-      <!-- GRID -->
-      <div class="col-lg-4 col-md-6 text-center">
-        <h5>
-          <a href="assets/img/certificates/cert_grid.jpg" class="glightbox" data-gallery="certificates">
-            GRID Certification
-          </a>
-        </h5>
-      </div>
-
-      <!-- Hackathon -->
-      <div class="col-lg-4 col-md-6 text-center">
-        <h5>
-          <a href="assets/img/certificates/cert_hackathon.jpg" class="glightbox" data-gallery="certificates">
-            Hackathon Certificate
-          </a>
-        </h5>
-      </div>
-
-      <!-- IBM RAG -->
-      <div class="col-lg-4 col-md-6 text-center">
-        <h5>
-          <a href="assets/img/certificates/cert_ibm_rag.jpg" class="glightbox" data-gallery="certificates">
-            IBM RAG Certification
-          </a>
-        </h5>
-      </div>
-
-      <!-- Infosys -->
-      <div class="col-lg-4 col-md-6 text-center">
-        <h5>
-          <a href="assets/img/certificates/cert_infosys.jpg" class="glightbox" data-gallery="certificates">
-            Infosys Certification
-          </a>
-        </h5>
-      </div>
-
-      <!-- Mindluster 1 -->
-      <div class="col-lg-4 col-md-6 text-center">
-        <h5>
-          <a href="assets/img/certificates/cert_mindluster_oneplus.jpg" class="glightbox" data-gallery="certificates">
-            Mindluster Certificate 1
-          </a>
-        </h5>
-      </div>
-
-      <!-- Mindluster 2 -->
-      <div class="col-lg-4 col-md-6 text-center">
-        <h5>
-          <a href="assets/img/certificates/cert_mindluster_web.jpg" class="glightbox" data-gallery="certificates">
-            Mindluster Certificate 2
-          </a>
-        </h5>
-      </div>
-
-      <!-- Prompt Engineering -->
-      <div class="col-lg-4 col-md-6 text-center">
-        <h5>
-          <a href="assets/img/certificates/cert_prompt.jpg" class="glightbox" data-gallery="certificates">
-            Prompt Engineering Certification
-          </a>
-        </h5>
-      </div>
-
     </div>
-  </div>
 
-</section>
+    <!-- LinkedIn Recent Credentials -->
+    <section id="certifications" class="section">
+      <div class="container">
 
+        <div class="section-heading text-center" data-aos="fade-up">
+          <div class="section-eyebrow"><i class="bi bi-stars"></i> Recent LinkedIn Credentials</div>
+          <h2>AI, Machine Learning &amp; Networking</h2>
+        </div>
+
+        <div class="row gy-4 mb-5">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
+            <div class="cert-card">
+              <div class="cert-thumb">
+                <div class="cert-thumb-badge">
+                  <i class="bi bi-router"></i>
+                  <span class="mono-tag">CISCO NETWORKING ACADEMY</span>
+                </div>
+              </div>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">Cisco &bull; DYPCOEI</div>
+                  <h5>CCNA: Introduction to Networks</h5>
+                  <p class="small mb-0" style="color: var(--muted-color);">Networking fundamentals, architecture, IP addressing, connectivity &amp; core protocols.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="cert-card">
+              <div class="cert-thumb">
+                <div class="cert-thumb-badge">
+                  <i class="bi bi-cpu"></i>
+                  <span class="mono-tag">UDEMY &bull; 49.5 HOURS</span>
+                </div>
+              </div>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">Udemy &bull; SuperDataScience</div>
+                  <h5>Machine Learning A-Z [2026]: AI, Python, R &amp; AWS</h5>
+                  <p class="small mb-0" style="color: var(--muted-color);">Comprehensive ML, Deep Learning, and AI pipelines using Python, R, and AWS.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+            <div class="cert-card">
+              <div class="cert-thumb">
+                <div class="cert-thumb-badge">
+                  <i class="bi bi-shield-check"></i>
+                  <span class="mono-tag">ANTHROPIC &amp; PARTNERS</span>
+                </div>
+              </div>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">Anthropic AI Fluency</div>
+                  <h5>AI Fluency Program</h5>
+                  <p class="small mb-0" style="color: var(--muted-color);">Foundational AI models, effective LLM workflows, and ethical AI frameworks.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="cert-card">
+              <div class="cert-thumb">
+                <div class="cert-thumb-badge">
+                  <i class="bi bi-award"></i>
+                  <span class="mono-tag">ICSAIEM-2026</span>
+                </div>
+              </div>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">International Conference &bull; DYPCOEI</div>
+                  <h5>ICSAIEM-2026 Paper Presentation</h5>
+                  <p class="small mb-0" style="color: var(--muted-color);">Presented &ldquo;Artificial Intelligence for Energy Efficiency&rdquo; at the 2nd International Conference.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="cert-card">
+              <div class="cert-thumb">
+                <div class="cert-thumb-badge">
+                  <i class="bi bi-people-fill"></i>
+                  <span class="mono-tag">BRAIN FOUNDATION</span>
+                </div>
+              </div>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">BRAIN &bull; Research &amp; AI</div>
+                  <h5>Bharat Research in AI &amp; NextGen Membership</h5>
+                  <p class="small mb-0" style="color: var(--muted-color);">Active member &amp; PromptWars &times; BRAIN DYPCOEI organizer &amp; Rank 16 finalist.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="cert-card">
+              <div class="cert-thumb">
+                <div class="cert-thumb-badge">
+                  <i class="bi bi-terminal"></i>
+                  <span class="mono-tag">MS-CIT &bull; NEXTWAVE</span>
+                </div>
+              </div>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">IT &amp; Developer Programs</div>
+                  <h5>MS-CIT &amp; NextWave Participation</h5>
+                  <p class="small mb-0" style="color: var(--muted-color);">Certified in MS-CIT and participated in NextWave technical skill programs.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Visual Certificate Gallery -->
+        <div class="section-heading text-center pt-3" data-aos="fade-up">
+          <div class="section-eyebrow"><i class="bi bi-images"></i> Certificate Gallery</div>
+          <h2>Click Any Certificate to Inspect</h2>
+        </div>
+
+        <div class="row gy-4">
+
+          <!-- IBM RAG -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="50">
+            <div class="cert-card">
+              <a href="assets/img/certificates/cert_ibm_rag.jpg" class="glightbox cert-thumb" data-gallery="certificates" data-title="IBM SkillsBuild - Introduction to Retrieval Augmented Generation (RAG) (Aug 2025)">
+                <img src="assets/img/certificates/cert_ibm_rag.jpg" alt="IBM RAG Certification">
+              </a>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">IBM SkillsBuild &bull; Aug 2025</div>
+                  <h5>Introduction to Retrieval Augmented Generation (RAG)</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hackathon -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="cert-card">
+              <a href="assets/img/certificates/cert_hackathon.jpg" class="glightbox cert-thumb" data-gallery="certificates" data-title="Hackathon Certificate">
+                <img src="assets/img/certificates/cert_hackathon.jpg" alt="Hackathon Certificate">
+              </a>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">Hackathon Achievement</div>
+                  <h5>National / Inter-Collegiate Hackathon</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Prompt Engineering / Prompt Wars -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+            <div class="cert-card">
+              <a href="assets/img/certificates/cert_prompt.jpg" class="glightbox cert-thumb" data-gallery="certificates" data-title="Prompt Wars: Dexterity 2K25-26, MMCOE Pune (Jan 2026)">
+                <img src="assets/img/certificates/cert_prompt.jpg" alt="Prompt Wars Certification">
+              </a>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">MMCOE Pune &bull; Jan 2026</div>
+                  <h5>Prompt Wars: Dexterity 2K25&ndash;26</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Grid Awakening -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="cert-card">
+              <a href="assets/img/certificates/cert_grid.jpg" class="glightbox cert-thumb" data-gallery="certificates" data-title="The Grid Awakening: Dexterity 2K25-26, MMCOE Pune (Jan 2026)">
+                <img src="assets/img/certificates/cert_grid.jpg" alt="Grid Awakening Certification">
+              </a>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">MMCOE Pune &bull; Jan 2026</div>
+                  <h5>The Grid Awakening: Dexterity 2K25&ndash;26</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Infosys -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+            <div class="cert-card">
+              <a href="assets/img/certificates/cert_infosys.jpg" class="glightbox cert-thumb" data-gallery="certificates" data-title="Infosys Springboard - Automatic Street Light (Centrado Kit) (Mar 2025)">
+                <img src="assets/img/certificates/cert_infosys.jpg" alt="Infosys Springboard Certification">
+              </a>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">Infosys Springboard &bull; Mar 2025</div>
+                  <h5>Automatic Street Light (Centrado Kit)</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- EBSCO -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="cert-card">
+              <a href="assets/img/certificates/cert_ebsco.jpg" class="glightbox cert-thumb" data-gallery="certificates" data-title="EBSCO Information Services - EBSCO eBooks / ECM Training (Oct 2024)">
+                <img src="assets/img/certificates/cert_ebsco.jpg" alt="EBSCO Certification">
+              </a>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">EBSCO Information Services &bull; Oct 2024</div>
+                  <h5>EBSCO eBooks &amp; ECM Training</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mindluster Web -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+            <div class="cert-card">
+              <a href="assets/img/certificates/cert_mindluster_web.jpg" class="glightbox cert-thumb" data-gallery="certificates" data-title="MindLuster - Website Design & Website Development (Jan 2026)">
+                <img src="assets/img/certificates/cert_mindluster_web.jpg" alt="MindLuster Web Certification">
+              </a>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">MindLuster &bull; Jan 2026</div>
+                  <h5>Website Design &amp; Web Development</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mindluster OnePlus -->
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="cert-card">
+              <a href="assets/img/certificates/cert_mindluster_oneplus.jpg" class="glightbox cert-thumb" data-gallery="certificates" data-title="MindLuster - OnePlus Repair Course (Jan 2026)">
+                <img src="assets/img/certificates/cert_mindluster_oneplus.jpg" alt="MindLuster OnePlus Repair Course">
+              </a>
+              <div class="cert-body">
+                <div>
+                  <div class="cert-issuer">MindLuster &bull; Jan 2026</div>
+                  <h5>OnePlus Hardware Repair Course</h5>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
 
   </main>
 
-  <footer id="footer" class="footer dark-background">
-    
-  <div class="container text-center">
-    <h3 class="PRATIK">Pratik Laxman Tekale</h3>
-    <p>UI/UX Designer & Developer</p>
-
-    <div class="social-links d-flex justify-content-center">
-      <a href="#"><i class="bi bi-linkedin"></i></a>
-      <a href="#"><i class="bi bi-github"></i></a>
-      <a href="#"><i class="bi bi-instagram"></i></a>
+  <!-- Footer -->
+  <footer id="footer" class="footer text-center">
+    <div class="container">
+      <p class="mb-2">&copy; 2026 <strong>Pratik Laxman Tekale</strong> &bull; <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">Kalyan Infotech</a>. All Rights Reserved.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contact</a>
+      </div>
     </div>
-
-    <div class="copyright mt-3">
-      © 2026 <strong>KALYAN SOFTWARES</strong>. All Rights Reserved.
-    </div>
-  </div>
-</footer>
-
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
+  <a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
 
-  <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-
-  <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
-
-<a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
-   class="whatsapp-float"
-   target="_blank">
-   <i class="bi bi-whatsapp"></i>
-</a>
-
 </body>
+
 </html>

@@ -1,85 +1,185 @@
-<link href="assets/css/main.css" rel="stylesheet">
-<link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="en">
 
-<section id="contact" class="contact section">
-  <div class="container">
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Contact | Pratik Laxman Tekale</title>
+  <meta name="description" content="Contact Pratik Laxman Tekale for Data Analytics, AI Engineering, Full-Stack Development, or Kalyan Infotech collaborations.">
 
-    <div class="section-title text-center">
-      <h2>Get In Touch</h2>
-      <p>Let’s build something amazing together 🚀</p>
+  <!-- Favicons -->
+  <link href="assets/img/profile.jpg" rel="icon">
+  <link href="assets/img/profile.jpg" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main & AI Theme CSS -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/ai-theme.css" rel="stylesheet">
+</head>
+
+<body class="contact-page">
+
+  <canvas id="ai-neural-canvas" aria-hidden="true"></canvas>
+  <div class="ai-ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ai-ambient-orb orb-2" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
+      <a href="index.html" class="logo d-flex align-items-center">
+        <span class="brand-mark">PT</span>
+        <h1 class="sitename">Pratik Tekale</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu d-flex align-items-center">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+        <button id="theme-toggle" class="theme-btn ms-3" type="button" aria-label="Toggle color theme">
+          <i class="bi bi-sun"></i>
+        </button>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
     </div>
+  </header>
 
-    <div class="row mt-5">
+  <main class="main">
 
-      <!-- Left Side Contact Info -->
-      <div class="col-lg-5">
-
-        <div class="contact-card">
-          <h4><i class="bi bi-geo-alt"></i> Location</h4>
-          <p>Pune, Maharashtra, India</p>
+    <!-- Page Title -->
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container text-center">
+          <div class="section-eyebrow"><i class="bi bi-send-check"></i> Connect &amp; Collaborate</div>
+          <h1>Get In Touch</h1>
+          <p>Open to Data Analyst, AI/ML, and Full-Stack Engineering roles as well as Kalyan Infotech digital projects.</p>
         </div>
-
-        <div class="contact-card">
-          <h4><i class="bi bi-envelope"></i> Email</h4>
-          <p>pratiklaxmantekale@gmail.com</p>
-        </div>
-
-        <div class="contact-card">
-          <h4><i class="bi bi-phone"></i> Phone</h4>
-          <p>+91 8767403677</p>
-        </div>
-
-        <div class="contact-card">
-          <h4><i class="bi bi-whatsapp"></i> WhatsApp</h4>
-          <a href="https://wa.me/918767403677" target="_blank">
-            Chat on WhatsApp
-          </a>
-        </div>
-
-        <div class="social-links mt-4">
-          <a href="https://www.linkedin.com/in/pratik-tekale-26753733b" target="_blank">
-            <i class="bi bi-linkedin"></i>
-          </a>
-          <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank">
-            <i class="bi bi-github"></i>
-          </a>
-        </div>
-
       </div>
-
-      <!-- Right Side Form -->
-      <div class="col-lg-7">
-       <form action="https://formspree.io/f/mojnlbbd" method="POST" class="custom-form">
-
-  <input type="hidden" name="_subject" value="New Portfolio Contact Message">
-  <input type="hidden" name="_captcha" value="false">
-
-  <div class="row">
-    <div class="col-md-6 mb-3">
-      <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Contact</li>
+          </ol>
+        </div>
+      </nav>
     </div>
 
-    <div class="col-md-6 mb-3">
-      <input type="email" name="email" class="form-control" placeholder="Your Email" required>
-    </div>
-  </div>
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="row gy-4 align-items-start">
 
-  <div class="mb-3">
-    <input type="text" name="subject" class="form-control" placeholder="Subject" required>
-  </div>
+          <!-- Left Side Contact Info -->
+          <div class="col-lg-5" data-aos="fade-right">
 
-  <div class="mb-3">
-    <textarea name="message" rows="5" class="form-control" placeholder="Your Message" required></textarea>
-  </div>
+            <div class="contact-card">
+              <h4><i class="bi bi-geo-alt me-2"></i>Location</h4>
+              <p>Pune / Pimpri-Chinchwad, Maharashtra, India</p>
+            </div>
 
-  <button type="submit" class="contact-btn">
-    Send Message
-  </button>
+            <div class="contact-card">
+              <h4><i class="bi bi-envelope me-2"></i>Email</h4>
+              <p><a href="mailto:pratiklaxmantekale@gmail.com">pratiklaxmantekale@gmail.com</a></p>
+            </div>
 
-</form>
+            <div class="contact-card">
+              <h4><i class="bi bi-phone me-2"></i>Phone &amp; WhatsApp</h4>
+              <p><a href="tel:+918767403677">+91 8767403677</a> &bull; <a href="https://wa.me/918767403677" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
+            </div>
 
+            <div class="contact-card">
+              <h4><i class="bi bi-globe2 me-2"></i>Company &amp; Links</h4>
+              <p><a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">www.kalyaninfotech.co.in</a></p>
+            </div>
+
+            <div class="ai-social-row mt-3">
+              <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener" class="ai-social-pill" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank" rel="noopener" class="ai-social-pill" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+              <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener" class="ai-social-pill" aria-label="Kalyan Infotech">
+                <i class="bi bi-globe2"></i>
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Right Side Form -->
+          <div class="col-lg-7" data-aos="fade-left">
+            <form action="https://formspree.io/f/mojnlbbd" method="POST" class="custom-form">
+              <h4 class="mb-4">Send a Direct Message</h4>
+              <input type="hidden" name="_subject" value="New Portfolio Contact Message">
+              <input type="hidden" name="_captcha" value="false">
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="col-md-6 mb-3">
+                  <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+                </div>
+              </div>
+
+              <div class="mb-3">
+                <input type="text" name="subject" class="form-control" placeholder="Subject" required>
+              </div>
+
+              <div class="mb-4">
+                <textarea name="message" rows="5" class="form-control" placeholder="Tell me about your role, project, or collaboration idea..." required></textarea>
+              </div>
+
+              <button type="submit" class="contact-btn">
+                <i class="bi bi-send me-2"></i>Send Message
+              </button>
+            </form>
+          </div>
+
+        </div>
       </div>
+    </section>
 
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer text-center">
+    <div class="container">
+      <p class="mb-2">&copy; 2026 <strong>Pratik Laxman Tekale</strong> &bull; <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">Kalyan Infotech</a>. All Rights Reserved.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank" rel="noopener">GitHub</a>
+        <a href="portfolio.html">Portfolio</a>
+      </div>
     </div>
-  </div>
-</section>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

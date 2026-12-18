@@ -4,79 +4,57 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Portfolio - Personal Bootstrap Template</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <title>Portfolio &amp; Projects | Pratik Laxman Tekale</title>
+  <meta name="description" content="AI, Data Analytics, and Full-Stack Web Engineering projects by Pratik Laxman Tekale including AegisPulseAI, CityPulse AI, WeIntern Analytics, Energy AI, Dhaga of India, and JeevanNet.">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/profile.jpg" rel="icon">
+  <link href="assets/img/profile.jpg" rel="apple-touch-icon">
 
-  <!-- Fonts -->
+  <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
-  <!-- Main CSS File -->
+  <!-- Main & AI Theme CSS -->
   <link href="assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Personal
-  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
-  * Updated: Mar 05 2025 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <link href="assets/css/ai-theme.css" rel="stylesheet">
 </head>
 
 <body class="portfolio-page">
 
-  <header id="header" class="header d-flex align-items-center fixed-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+  <canvas id="ai-neural-canvas" aria-hidden="true"></canvas>
+  <div class="ai-ambient-orb orb-1" aria-hidden="true"></div>
+  <div class="ai-ambient-orb orb-2" aria-hidden="true"></div>
 
+  <!-- Header -->
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.webp" alt=""> -->
-        <h1 class="sitename">Personal</h1>
+        <span class="brand-mark">PT</span>
+        <h1 class="sitename">Pratik Tekale</h1>
       </a>
 
-      <nav id="navmenu" class="navmenu">
+      <nav id="navmenu" class="navmenu d-flex align-items-center">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="resume.html">Resume</a></li>
           <li><a href="certifications.html">Certifications</a></li>
-
           <li><a href="portfolio.html" class="active">Portfolio</a></li>
-          <li class="dropdown"><a href="#"><span>Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
-            </ul>
-          </li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
+        <button id="theme-toggle" class="theme-btn ms-3" type="button" aria-label="Toggle color theme">
+          <i class="bi bi-sun"></i>
+        </button>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-
     </div>
   </header>
 
@@ -85,128 +63,321 @@
     <!-- Page Title -->
     <div class="page-title" data-aos="fade">
       <div class="heading">
-        <div class="container">
-          <div class="row d-flex justify-content-center text-center">
-            <div class="col-lg-8">
-              <h1>Projects</h1>
-
-              
-            </div>
-          </div>
+        <div class="container text-center">
+          <div class="section-eyebrow"><i class="bi bi-kanban"></i> Engineering Showcase</div>
+          <h1>Projects &amp; Builds</h1>
+          <p>Agentic AI applications, urban intelligence dashboards, WeIntern data analytics, ML energy systems, and live client platforms.</p>
         </div>
       </div>
       <nav class="breadcrumbs">
         <div class="container">
           <ol>
             <li><a href="index.html">Home</a></li>
-            <li class="current">Projects</li>
-
+            <li class="current">Portfolio</li>
           </ol>
         </div>
       </nav>
-    </div><!-- End Page Title -->
+    </div>
 
     <!-- Portfolio Section -->
     <section id="portfolio" class="portfolio section">
-
       <div class="container">
 
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+        <div class="isotope-layout" data-default-filter="*" data-layout="fitRows" data-sort="original-order">
 
-          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
-  <li data-filter="*" class="filter-active">All Projects</li>
-  <li data-filter=".filter-jeevannet">JeevanNet</li>
-  <li data-filter=".filter-oswap">OSWAP Project</li>
-</ul>
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="50">
+            <li data-filter="*" class="filter-active">All Projects</li>
+            <li data-filter=".filter-ai">AI &amp; Agents</li>
+            <li data-filter=".filter-data">Data Analytics</li>
+            <li data-filter=".filter-web">Web &amp; Full-Stack</li>
+          </ul>
 
-<div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="120">
 
-  <!-- JeevanNet Project -->
-  <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-jeevannet">
-    <div class="portfolio-content h-100">
-      <img src="assets/img/portfolio/jeevannet.jpg" class="img-fluid" alt="JeevanNet Project">
-      <div class="portfolio-info">
-        <h4>JeevanNet</h4>
-        <p>Hospital Management System</p>
-        <a href="assets/img/portfolio/jeevannet.jpg" class="glightbox preview-link">
-          <i class="bi bi-zoom-in"></i>
-        </a>
-      </div>
-    </div>
-  </div>
+            <!-- 1. AegisPulseAI -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai">
+              <div class="project-card">
+                <div class="project-visual">
+                  <div class="project-banner-art">
+                    <div class="d-flex justify-content-between align-items-start">
+                      <div class="banner-icon"><i class="bi bi-shield-shaded"></i></div>
+                      <span class="tech-pill">PromptWars &times; NMIET</span>
+                    </div>
+                    <div>
+                      <span class="mono-tag" style="color: var(--accent-color);">AGENTIC AI</span>
+                      <h4 class="mb-0 mt-1">AegisPulseAI</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div>
+                    <p style="color: var(--muted-color);" class="small">
+                      Autonomous, secure Agentic AI application engineered for Hack2Skill's &ldquo;Build Beyond AI&rdquo; challenge using Google Cloud, Gemini, Firebase &amp; Vercel.
+                    </p>
+                    <div class="tech-pill-group mb-3">
+                      <span class="tech-pill">Gemini AI</span>
+                      <span class="tech-pill">Firebase</span>
+                      <span class="tech-pill">Vercel</span>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <a href="portfolio-details.html?project=aegispulse" class="fw-semibold small">Project Details <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://lnkd.in/ddaMkfXD" target="_blank" rel="noopener" class="small"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-  <!-- OSWAP Project -->
-  <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-oswap">
-    <div class="portfolio-content h-100">
-      <img src="assets/img/portfolio/oswap1.jpg" class="img-fluid" alt="OSWAP Project">
-      <div class="portfolio-info">
-        <h4>OSWAP</h4>
-        <p>Online Service Web Application</p>
-        <a href="assets/img/portfolio/oswap1.jpg" class="glightbox preview-link">
-          <i class="bi bi-zoom-in"></i>
-        </a>
-      </div>
-    </div>
-  </div>
+            <!-- 2. CityPulse AI -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai filter-web">
+              <div class="project-card">
+                <div class="project-visual">
+                  <div class="project-banner-art">
+                    <div class="d-flex justify-content-between align-items-start">
+                      <div class="banner-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                      <span class="tech-pill">Rank 16 &bull; 93.44</span>
+                    </div>
+                    <div>
+                      <span class="mono-tag" style="color: var(--accent-color);">URBAN INTELLIGENCE</span>
+                      <h4 class="mb-0 mt-1">CityPulse AI</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div>
+                    <p style="color: var(--muted-color);" class="small">
+                      Mumbai urban intelligence dashboard unifying multimodal citizen feeds, real-time weather &amp; traffic APIs, and hazard-avoidance spatial routing.
+                    </p>
+                    <div class="tech-pill-group mb-3">
+                      <span class="tech-pill">Next.js</span>
+                      <span class="tech-pill">React</span>
+                      <span class="tech-pill">Spatial AI</span>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <a href="portfolio-details.html?project=citypulse" class="fw-semibold small">Project Details <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://lnkd.in/d79wCNkA" target="_blank" rel="noopener" class="small"><i class="bi bi-box-arrow-up-right"></i> Demo</a>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-</div>
+            <!-- 3. WeIntern E-Commerce Analytics -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-data">
+              <div class="project-card">
+                <div class="project-visual">
+                  <div class="project-banner-art">
+                    <div class="d-flex justify-content-between align-items-start">
+                      <div class="banner-icon"><i class="bi bi-graph-up-arrow"></i></div>
+                      <span class="tech-pill">WeIntern</span>
+                    </div>
+                    <div>
+                      <span class="mono-tag" style="color: var(--accent-color);">DATA ANALYTICS</span>
+                      <h4 class="mb-0 mt-1">E-Commerce Sales &amp; EDA</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div>
+                    <p style="color: var(--muted-color);" class="small">
+                      End-to-end retail data cleaning, Revenue KPI computation (AOV, top SKUs, country &amp; monthly trends), and Matplotlib visual dashboards.
+                    </p>
+                    <div class="tech-pill-group mb-3">
+                      <span class="tech-pill">Python 3.11</span>
+                      <span class="tech-pill">Pandas</span>
+                      <span class="tech-pill">Matplotlib</span>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <a href="portfolio-details.html?project=weintern" class="fw-semibold small">Project Details <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
 
+            <!-- 4. AI Energy Efficiency System -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai filter-data">
+              <div class="project-card">
+                <div class="project-visual">
+                  <div class="project-banner-art">
+                    <div class="d-flex justify-content-between align-items-start">
+                      <div class="banner-icon"><i class="bi bi-lightning-charge"></i></div>
+                      <span class="tech-pill">ICSAIEM-2026</span>
+                    </div>
+                    <div>
+                      <span class="mono-tag" style="color: var(--accent-color);">ML + FLASK</span>
+                      <h4 class="mb-0 mt-1">AI Energy Efficiency</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div>
+                    <p style="color: var(--muted-color);" class="small">
+                      Full-stack ML web dashboard predicting and optimizing smart electricity consumption, paired with peer-reviewed published research.
+                    </p>
+                    <div class="tech-pill-group mb-3">
+                      <span class="tech-pill">Python</span>
+                      <span class="tech-pill">Flask</span>
+                      <span class="tech-pill">Scikit-Learn</span>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <a href="portfolio-details.html?project=energy" class="fw-semibold small">Project Details <i class="bi bi-arrow-right"></i></a>
+                  </div>
+                </div>
+              </div>
+            </div>
 
-          </div><!-- End Portfolio Container -->
+            <!-- 5. Dhaga of India -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="project-card">
+                <div class="project-visual">
+                  <div class="project-banner-art">
+                    <div class="d-flex justify-content-between align-items-start">
+                      <div class="banner-icon"><i class="bi bi-bag-check"></i></div>
+                      <span class="tech-pill">Live Production</span>
+                    </div>
+                    <div>
+                      <span class="mono-tag" style="color: var(--accent-color);">CLIENT WEBSITE</span>
+                      <h4 class="mb-0 mt-1">Dhaga of India</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div>
+                    <p style="color: var(--muted-color);" class="small">
+                      Live commercial product showcase built with responsive UI and direct WhatsApp ordering integration.
+                    </p>
+                    <div class="tech-pill-group mb-3">
+                      <span class="tech-pill">Responsive UI</span>
+                      <span class="tech-pill">WhatsApp API</span>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <a href="portfolio-details.html?project=dhaga" class="fw-semibold small">Project Details <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://dhagaofindia.com" target="_blank" rel="noopener" class="small"><i class="bi bi-box-arrow-up-right"></i> Visit</a>
+                  </div>
+                </div>
+              </div>
+            </div>
 
+            <!-- 6. Kalyan Infotech -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="project-card">
+                <div class="project-visual">
+                  <div class="project-banner-art">
+                    <div class="d-flex justify-content-between align-items-start">
+                      <div class="banner-icon"><i class="bi bi-buildings"></i></div>
+                      <span class="tech-pill">Founder</span>
+                    </div>
+                    <div>
+                      <span class="mono-tag" style="color: var(--accent-color);">TECH VENTURE</span>
+                      <h4 class="mb-0 mt-1">Kalyan Infotech</h4>
+                    </div>
+                  </div>
+                </div>
+                <div class="project-body">
+                  <div>
+                    <p style="color: var(--muted-color);" class="small">
+                      Full-service digital solutions &amp; software agency delivering Web/App development, AI/ML, UI/UX, Cloud &amp; Cyber Security.
+                    </p>
+                    <div class="tech-pill-group mb-3">
+                      <span class="tech-pill">Web &amp; App</span>
+                      <span class="tech-pill">AI Solutions</span>
+                      <span class="tech-pill">SEO</span>
+                    </div>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center">
+                    <a href="portfolio-details.html?project=kalyan" class="fw-semibold small">Project Details <i class="bi bi-arrow-right"></i></a>
+                    <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener" class="small"><i class="bi bi-box-arrow-up-right"></i> Visit</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 7. JeevanNet -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ai filter-web">
+              <div class="project-card">
+                <div class="project-visual">
+                  <img src="assets/img/portfolio/jeevannet.jpg" alt="JeevanNet Hospital Management & Mind AI Project">
+                </div>
+                <div class="project-body">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                      <span class="mono-tag" style="color: var(--accent-color);">2ND PRIZE IDEATHON</span>
+                    </div>
+                    <h5>JeevanNet</h5>
+                    <p style="color: var(--muted-color);" class="small">
+                      Hospital Management System &amp; Mind AI concept awarded 2nd Prize at Ideathon.
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-2">
+                    <a href="portfolio-details.html?project=jeevannet" class="fw-semibold small">Project Details <i class="bi bi-arrow-right"></i></a>
+                    <a href="assets/img/portfolio/jeevannet.jpg" class="glightbox small" data-gallery="projects" data-title="JeevanNet - Hospital Management & Mind AI"><i class="bi bi-zoom-in"></i> Preview</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 8. OSWAP -->
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-web">
+              <div class="project-card">
+                <div class="project-visual">
+                  <img src="assets/img/portfolio/oswap1.jpg" alt="OSWAP Online Service Web Application">
+                </div>
+                <div class="project-body">
+                  <div>
+                    <div class="d-flex justify-content-between align-items-center mb-1">
+                      <span class="mono-tag" style="color: var(--accent-color);">WEB PLATFORM</span>
+                    </div>
+                    <h5>OSWAP</h5>
+                    <p style="color: var(--muted-color);" class="small">
+                      Online Service Web Application designed for streamlined digital service workflows and clean UI/UX.
+                    </p>
+                  </div>
+                  <div class="d-flex justify-content-between align-items-center mt-2">
+                    <a href="portfolio-details.html?project=oswap" class="fw-semibold small">Project Details <i class="bi bi-arrow-right"></i></a>
+                    <a href="assets/img/portfolio/oswap1.jpg" class="glightbox small" data-gallery="projects" data-title="OSWAP - Online Service Web Application"><i class="bi bi-zoom-in"></i> Preview</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
         </div>
 
       </div>
-
-    </section><!-- /Portfolio Section -->
+    </section>
 
   </main>
 
-  <footer id="footer" class="footer dark-background">
-
-      <div class="container">
-        <div class="copyright">
-          <strong class="px-1 sitename">Kalyan Softwares</strong>
-
-        </div>
-        <div class="credits">
-          <!-- All the links in the footer should remain intact. -->
-          <!-- You can delete the links only if you've purchased the pro version. -->
-          <!-- Licensing information: https://bootstrapmade.com/license/ -->
-          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-         Designed by Kalyan Softwares
-
-        </div>
+  <!-- Footer -->
+  <footer id="footer" class="footer text-center">
+    <div class="container">
+      <p class="mb-2">&copy; 2026 <strong>Pratik Laxman Tekale</strong> &bull; <a href="https://www.kalyaninfotech.co.in/" target="_blank" rel="noopener">Kalyan Infotech</a>. All Rights Reserved.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="https://www.linkedin.com/in/pratik-laxman-tekale-26753733b/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/PRATIKTEKALE2005-MAX" target="_blank" rel="noopener">GitHub</a>
+        <a href="contact.html">Contact</a>
       </div>
     </div>
   </footer>
 
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
+  <a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
+     class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
 
-  <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
   <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-
-  <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
-
-<a href="https://wa.me/918767403677?text=Hello%20Pratik,%20I%20want%20to%20discuss%20a%20project%20with%20you."
-   class="whatsapp-float"
-   target="_blank">
-   <i class="bi bi-whatsapp"></i>
-</a>
-
 </body>
+
 </html>
